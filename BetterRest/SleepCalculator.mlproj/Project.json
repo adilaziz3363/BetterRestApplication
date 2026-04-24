@@ -1,0 +1,29 @@
+{
+  "activityEntities" : [
+    "projectCreated",
+    [
+      {
+        "createdDate" : "2026-04-17T11:48:57Z",
+        "event" : "projectCreated",
+        "id" : "6BC06922-F613-4C82-BF50-7CF243587E1F",
+        "subtitle" : "BetterRest",
+        "title" : "Project Created"
+      }
+    ]
+  ],
+  "authorName" : "Delirious",
+  "createdDate" : "2026-04-17T11:48:57Z",
+  "description" : "",
+  "id" : "055347B2-1E98-435F-B063-6D68BBAC531B",
+  "license" : "",
+  "location" : "",
+  "modifiedDate" : "2026-04-17T11:48:57Z",
+  "projectName" : "BetterRest",
+  "settingsEntity" : {
+    "snapshotOnExtendTraining" : true,
+    "snapshotOnResumeTraining" : false
+  },
+  "taskType" : "generalRegresor",
+  "title" : "Tabular Regression",
+  "version" : "1.1"
+}
